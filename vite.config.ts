@@ -6,6 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages project-site base path
+    base: '/Si-ge-darna-mall/',
     plugins: [
       react(),
       tailwindcss(),
