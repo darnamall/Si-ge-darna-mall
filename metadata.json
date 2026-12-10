@@ -1,0 +1,6 @@
+{
+  "name": "DARNA MALL HQ — Siège Social Virtuel 3D",
+  "description": "Simulation interactive 3D du siège social DARNA MALL HQ : explorez les départements, observez vos 9 agents IA travailler et se déplacer en temps réel, lancez des réunions et approuvez leurs rapports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
